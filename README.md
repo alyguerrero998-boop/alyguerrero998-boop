@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hola, soy Aly Dalai Guerrero Padilla
 
-<!--
-**alyguerrero998-boop/alyguerrero998-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Actuaría y Ciencia de Datos en Universidad Michoacana de San Nicolás de Hidalgo. Me interesa aplicar la matemática actuarial y el análisis de datos a problemas de finanzas y banca: riesgo de crédito, valuación y comportamiento de clientes.
 
-Here are some ideas to get you started:
+## Enfoque profesional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco incorporarme a un área de analítica, riesgos o planeación financiera de una institución bancaria o aseguradora. Mi forma de trabajar parte del problema de negocio, lo traduce a un modelo con fundamento matemático y termina en una decisión que se pueda justificar con números.
+
+## Herramientas
+
+- Lenguajes: Python (pandas, NumPy, SciPy, scikit-learn, matplotlib), SQL
+- Estadística y actuaría: análisis de supervivencia, tablas de vida, matemática financiera, regresión logística y modelos de riesgos proporcionales
+- Otras: Git y GitHub, Excel, MySQL
+
+## Proyectos
+
+| Proyecto | De qué trata | Herramientas |
+|---|---|---|
+| [Abandono de clientes bancarios](https://github.com/alyguerrero998-boop/abandono-clientes-bancarios) | Tabla de vida de clientes, modelo Weibull, predicción a 12 meses y valor presente actuarial para decidir a quién retener | Python, scikit-learn |
+| [PROYECTO 2](https://github.com/alyguerrero998-boop/[REPOSITORIO-2]) | [Una línea sobre el proyecto] | [Herramientas] |
+| [PROYECTO 3](https://github.com/alyguerrero998-boop/[REPOSITORIO-3]) | [Una línea sobre el proyecto] | [Herramientas] |
+
+Cada repositorio incluye su README con instrucciones de ejecución, un documento teórico con el porqué, el para qué y el cómo, el código y los datos.
+
+## Objetivos de carrera
+
+- Trabajar en modelación de riesgos o analítica de clientes en banca.
+- Presentar la certificación de actuario y fortalecer mi formación en riesgo de crédito.
+- Seguir construyendo proyectos con datos y documentarlos para que otra persona pueda reproducirlos.
+
+## Contacto
+
+[github.com/alyguerrero998-boop](https://github.com/alyguerrero998-boop)
