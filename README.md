@@ -9,7 +9,7 @@ Busco incorporarme a un área de analítica, riesgos o planeación financiera de
 ## Herramientas
 
 - Lenguajes: Python (pandas, NumPy, SciPy, scikit-learn, matplotlib), SQL
-- Estadística y actuaría: análisis de supervivencia, tablas de vida, matemática financiera, regresión logística, modelos de riesgos proporcionales, cópulas y simulación Monte Carlo
+- Estadística y actuaría: análisis de supervivencia, tablas de vida, matemática financiera, regresión logística, modelos de riesgos proporcionales, cópulas, simulación Monte Carlo y riesgo de tasa de interés
 - Otras: Git y GitHub, Excel, MySQL
 
 ## Proyectos
@@ -18,7 +18,7 @@ Busco incorporarme a un área de analítica, riesgos o planeación financiera de
 |---|---|---|
 | [Abandono de clientes bancarios](https://github.com/alyguerrero998-boop/abandono-clientes-bancarios) | Tabla de vida de clientes, modelo Weibull, predicción a 12 meses y valor presente actuarial para decidir a quién retener | Python, scikit-learn |
 | [Riesgo de liquidez bancaria](https://github.com/alyguerrero998-boop/riesgo-liquidez-bancaria) | Salidas de depósitos por segmento frente a los factores de Basilea III, simulación con cópula gaussiana, estrés inverso y colchón de activos líquidos | Python, SciPy |
-| [PROYECTO 3](https://github.com/alyguerrero998-boop/[REPOSITORIO-3]) | [Una línea sobre el proyecto] | [Herramientas] |
+| [Riesgo de tasa de interés del balance](https://github.com/alyguerrero998-boop/riesgo-tasa-balance) | Brecha de repreciación, valor económico del capital y margen financiero bajo choques de tasa, con beta de depósitos y simulación de Vasicek | Python, SciPy |
 
 Cada repositorio incluye su README con instrucciones de ejecución, un documento teórico con el porqué, el para qué y el cómo, el código y los datos.
 
