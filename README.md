@@ -4,7 +4,7 @@ Estudiante de Actuaría y Ciencia de Datos en Universidad Michoacana de San Nico
 
 ## Enfoque profesional
 
-Busco incorporarme a un área de analítica, riesgos o planeación financiera de una institución bancaria o aseguradora. Mi forma de trabajar parte del problema de negocio, lo traduce a un modelo con fundamento matemático y termina en una decisión que se pueda justificar con números.
+Busco incorporarme a un área de analítica, riesgos o planeación financiera de una institución bancaria. Mi forma de trabajar parte del problema de negocio, lo traduce a un modelo con fundamento matemático y termina en una decisión que se pueda justificar con números.
 
 ## Herramientas
 
